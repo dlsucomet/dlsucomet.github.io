@@ -7,6 +7,10 @@
   year: 2026
   papers:
     - id: delegatingordoing
+- conf: "Space CHI 2026"
+  year: 2026
+  papers:
+    - id: spacehud
 - conf: "IEEE RO-MAN 2026"
   year: 2026
   papers:
