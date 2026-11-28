@@ -1,5 +1,113 @@
 var papers = [
     {
+    "title": "Same Lessons, Different Pathways: Exploring HMD-Based Guidance for Jazz Piano Improvisation",
+    "year": "2026",
+    "authors": [
+        {
+            "type": "coauth",
+            "name": "Sarmiento, Rafael Michael Ramos"
+        },
+        {
+            "type": "coauth",
+            "name": "Miranda, Jamar Lance Fernandez"
+        },
+        {
+            "type": "coauth",
+            "name": "Ducut, Ezekiel"
+        },
+        {
+            "type": "coauth",
+            "name": "Hidalgo, Francisco Jose"
+        },
+        {
+            "type": "coauth",
+            "name": "Štor, Sandi"
+        },
+        {
+            "type": "coauth",
+            "name": "Weerasinghe, Maheshya"
+        },
+        {
+            "type": "me",
+            "name": "Deja, Jordan Aiko"
+        }
+    ],
+    "doi": "10.1145/3845796.3859302",
+    "conference": "ISS 2026",
+    "proceedings": "Companion Proceedings of the 2026 Conference on Interactive Surfaces and Spaces",
+    "volume": "",
+    "keywords": "mixed reality, head-mounted displays, jazz improvisation, piano learning, music education, creativity support, user study",
+    "pages": "27-32",
+    "publisher": "Association for Computing Machinery",
+    "abstract": "Learning jazz improvisation requires learners to recognize patterns, respond to harmony, and make expressive decisions in real time. We present MetaMelodies, an HMD-based piano learning system that uses spatial guidance to support improvisation practice. We evaluated the system in a four-day between-subjects study with 12 learned pianists, comparing HMD-based XR guidance with an instructionally equivalent tablet condition using the same jazz curriculum. Across both conditions, cognitive load peaked when harder lessons were introduced and declined by Day 4, while improvisation activity increased over time. Participants showed learning progression over time, including reduced cognitive load and increased improvisation activity. We found no significant condition differences in cognitive load, creativity support, or expert-rated improvisation performance. However, XR produced significantly higher hedonic user experience and encouraged more immersive, exploratory, and embodied engagement, while non-XR participants described more deliberate and goal-oriented practice. These findings suggest that HMD-based guidance may shape how learners approach improvisation more strongly than their short-term performance outcomes, highlighting different pathways through the same learning experience.",
+    "figures": ["metaposter"],
+    "pdf": "",
+    "award": [],
+    "isAbstract": "",
+    "url": "https://doi.org/10.1145/3845796.3859302",
+    "citation": "Rafael Michael Ramos Sarmiento, Jamar Lance Fernandez Miranda, Ezekiel Ducut, Francisco Jose Hidalgo, Sandi Štor, Maheshya Weerasinghe & Jordan Aiko Deja (2026). Same Lessons, Different Pathways: Exploring HMD-Based Guidance for Jazz Piano Improvisation. Companion Proceedings of the 2026 Conference on Interactive Surfaces and Spaces (ISS Companion '26), 27–32. https://doi.org/10.1145/3845796.3859302"
+},
+{
+    "title": "Demo: MetaMelodies as a Portable Piano Improvisation Learning Space",
+    "year": "2026",
+    "authors": [
+        {
+            "type": "me",
+            "name": "Deja, Jordan Aiko"
+        },
+        {
+            "type": "coauth",
+            "name": "Hidalgo, Francisco Jose"
+        },
+        {
+            "type": "coauth",
+            "name": "Sarmiento, Rafael Michael Ramos"
+        },
+        {
+            "type": "coauth",
+            "name": "Miranda, Jamar Lance Fernandez"
+        },
+        {
+            "type": "coauth",
+            "name": "Ducut, Ezekiel"
+        },
+        {
+            "type": "coauth",
+            "name": "Gamboa, Mikkel Dominic"
+        },
+        {
+            "type": "coauth",
+            "name": "Štor, Sandi"
+        },
+        {
+            "type": "coauth",
+            "name": "Butaslac, Isidro"
+        },
+        {
+            "type": "coauth",
+            "name": "Caluya, Nicko R."
+        },
+        {
+            "type": "coauth",
+            "name": "Weerasinghe, Maheshya"
+        }
+    ],
+    "doi": "10.1145/3845796.3859291",
+    "conference": "ISS 2026",
+    "proceedings": "Companion Proceedings of the 2026 Conference on Interactive Surfaces and Spaces",
+    "volume": "",
+    "keywords": "mixed reality, extended reality, head-mounted displays, jazz improvisation, piano learning, piano roll, music education, creativity support",
+    "pages": "99-103",
+    "publisher": "Association for Computing Machinery",
+    "abstract": "We present MetaMelodies, a portable HMD-based XR piano learning space for jazz improvisation. Building on ImproVisAR, which used projector-based AR to scaffold improvisation, MetaMelodies translates piano-roll guidance, virtual music sheets, harmony cues, metronome support, and composition prompts into a mixed physical–virtual setup using a Meta Quest 3 headset and a MIDI keyboard. MetaMelodies supports a complete interaction flow: calibrating the physical keyboard, observing spatial piano-roll guidance, practicing short jazz phrases, and improvising responses through Compose-on-the-Fly. Beyond a single-site prototype, MetaMelodies is being deployed across research sites in the Philippines, Slovenia, and Japan, enabling us to examine how HMD-based music-learning systems travel across labs, hardware setups, and pedagogical contexts. This demo invites discussion on how AR music guidance changes when moved from fixed projection into portable HMD-based XR, and how immersive spaces can support creative learning, exploration, and expressive practice.",
+    "figures": ["metademo"],
+    "pdf": "",
+    "award": [],
+    "isAbstract": "",
+    "url": "https://doi.org/10.1145/3845796.3859291",
+    "citation": "Jordan Aiko Deja, Francisco Jose Hidalgo, Rafael Michael Ramos Sarmiento, Jamar Lance Fernandez Miranda, Ezekiel Ducut, Mikkel Dominic Gamboa, Sandi Štor, Isidro Butaslac, Nicko R. Caluya & Maheshya Weerasinghe (2026). Demo: MetaMelodies as a Portable Piano Improvisation Learning Space. Companion Proceedings of the 2026 Conference on Interactive Surfaces and Spaces (ISS Companion '26), 99–103. https://doi.org/10.1145/3845796.3859291"
+},
+    {
     "title": "Delegating or Doing? Understanding User Behavior in Hybrid Human–Agent Interfaces",
     "year": "2026",
     "authors": [
@@ -30,7 +138,7 @@ var papers = [
     "abstract": "Large Language Models (LLMs) are increasingly embedded into applications, allowing users to complete tasks either through direct manipulation or by delegating actions to conversational agents. However, little is known about how users balance these modalities when both are available. We present a web-based content management system augmented with an LLM agent through the Model Context Protocol (MCP), enabling users to perform CRUD tasks through a graphical interface, a conversational agent, or both. We conducted a between-subjects study (N=73) comparing three interaction modes: Traditional-Only, AI-First, and Hybrid. Across sixteen scenarios, we analyzed task completion time, interaction logs, and delegation behavior. AI-assisted interaction significantly reduced clicks, page navigations, and scrolling, indicating lower interaction effort. Surprisingly, these reductions did not translate into faster task completion, as task duration did not differ significantly across conditions. We also found no significant relationship between CRUD operation type and delegation, suggesting that users did not systematically avoid delegating higher-risk actions. Instead, delegation varied far more between participants than between tasks, with individual differences accounting for roughly half the variance in assistant use (ICC =.50). Our findings suggest that the primary benefit of human–agent interfaces may be reducing interaction effort rather than improving speed, and that delegation reflects who the user is more than what the task demands.",
     "figures": [],
     "pdf": "",
-    "award": [],
+    "award": ["Best Paper"],
     "isAbstract": "",
     "url": "https://doi.org/10.1145/3841580.3841625",
     "citation": "Gavin Dizon, Tyrone Justin Sta. Maria, Jordan Aiko Deja & Yasuyuki Sumi (2026). Delegating or Doing? Understanding User Behavior in Hybrid Human–Agent Interfaces. Proceedings of the 14th International Conference on Human-Agent Interaction (HAI '26), Article 19, 1–9. https://doi.org/10.1145/3841580.3841625"
