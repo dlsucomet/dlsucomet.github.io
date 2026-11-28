@@ -51,6 +51,23 @@
       citation: "Gavin Dizon, Tyrone Justin Sta. Maria, Jordan Aiko Deja & Yasuyuki Sumi (2026). Delegating or Doing? Understanding User Behavior in Hybrid Human–Agent Interfaces. Proceedings of the 14th International Conference on Human-Agent Interaction (HAI '26), Article 19, 1–9. https://doi.org/10.1145/3841580.3841625"
       bibtex-cite: "@inproceedings{dizon2026delegating,</br>\n  title={Delegating or Doing? Understanding User Behavior in Hybrid Human–Agent Interfaces},</br>\n  author={Dizon, Gavin and Sta. Maria, Tyrone Justin and Deja, Jordan Aiko and Sumi, Yasuyuki},</br>\n  booktitle={Proceedings of the 14th International Conference on Human-Agent Interaction},</br>\n  year={2026},</br>\n  articleno={19},</br>\n  numpages={9},</br>\n  publisher={Association for Computing Machinery},</br>\n  address={New York, NY, USA},</br>\n  location={Osaka, Japan},</br>\n  series={HAI '26},</br>\n  isbn={9798400725753},</br>\n  doi={10.1145/3841580.3841625},</br>\n  url={https://doi.org/10.1145/3841580.3841625},</br>\n  keywords={Conversational Agents, Human-Agent Interaction, Model Context Protocol, Interaction Modality}</br>\n}"
 
+    - id: spacehud
+      title: "Space-HUD: The Effect of XR Instruction Placement on Gloved Space Maintenance Tasks"
+      authors: Jordan Aiko Deja, Mikkel Dominic Gamboa, Rendell Christian Ngo, Nuwan T Attygalle, Radu-Daniel Vatavu & Jean Vanderdonckt
+      year: 2026
+      venue: "SpaceCHI 2026: 5th International Conference on Human-Computer Interaction in Space Exploration"
+      link: https://www.researchgate.net/profile/Jordan-Aiko-Deja/publication/414515769_Space-HUD_The_Effect_of_XR_Instruction_Placement_on_Gloved_Space_Maintenance_Tasks/links/6ab33258db7d3b1c539fa19f/Space-HUD-The-Effect-of-XR-Instruction-Placement-on-Gloved-Space-Maintenance-Tasks.pdf
+      doi: 
+      file:
+      page: /papers/spacehud
+      cite: /papers/spacehud#cite
+      bibtex: /papers/spacehud#bibtex
+      figure: ../assets/png/spacehud.png
+      alt: "HXIL placeholder image for Space-HUD: The Effect of XR Instruction Placement on Gloved Space Maintenance Tasks"
+      abstract: ""
+      citation: ""
+      bibtex-cite: "@inproceedings{deja2026spacehud,\n title={Space-HUD: The Effect of XR Instruction Placement on Gloved Space Maintenance Tasks},\n author={Deja, Jordan Aiko and Gamboa, Mikkel Dominic and Ngo, Rendell Christian and Attygalle, Nuwan T and Vatavu, Radu-Daniel and Vanderdonckt, Jean},\n booktitle={Proceedings of the 5th International Conference on Human-Computer Interaction in Space Exploration (SpaceCHI 2026)},\n pages={1--17},\n year={2026}\n }"
+      
     - id: first-contact
       title: "First Contact Matters: Exploring Pedestrian Perceptions of a Drone-Based Crossing Companion"
       authors: Daphne Janelyn Go, Harvey Shawn Chua, Robert Joachim Encinas, Kyle Carlo Lasala, Lanz Kendall Lim, Maria Monica Manlises, Tyler Justin Tan & Jordan Aiko Deja
