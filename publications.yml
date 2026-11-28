@@ -1,5 +1,40 @@
 - name: 2026
   papers:
+    - id: metaposter
+      title: "Same Lessons, Different Pathways: Exploring HMD-Based Guidance for Jazz Piano Improvisation"
+      authors: Rafael Michael Ramos Sarmiento, Jamar Lance Fernandez Miranda, Ezekiel Ducut, Francisco Jose Hidalgo, Sandi Štor, Maheshya Weerasinghe & Jordan Aiko Deja
+      year: 2026
+      venue: "ISS'26: 2026 Conference on Interactive Surfaces and Spaces"
+      link:
+      doi: "doi.org/10.1145/3845796.3859302"
+      file:
+      page: 
+      cite: /papers/metaposter#cite
+      bibtex: /papers/metaposter#bibtex
+      figure: ../assets/png/metaposter.png
+      alt: "HXIL placeholder image for Same Lessons, Different Pathways: Exploring HMD-Based Guidance for Jazz Piano Improvisation"
+      abstract: ""
+      citation: "Rafael Michael Ramos Sarmiento, Jamar Lance Fernandez Miranda, Ezekiel Ducut, Francisco Jose Hidalgo, Sandi Štor, Maheshya Weerasinghe & Jordan Aiko Deja (2026). Same Lessons, Different Pathways: Exploring HMD-Based Guidance for Jazz Piano Improvisation. Companion Proceedings of the 2026 Conference on Interactive Surfaces and Spaces (ISS Companion '26), 27–32. https://doi.org/10.1145/3845796.3859302"
+      bibtex-cite: "@inproceedings{metaposter,</br>\n  title={Same Lessons, Different Pathways: Exploring HMD-Based Guidance for Jazz Piano Improvisation},</br>\n  author={Sarmiento, Rafael Michael Ramos and Miranda, Jamar Lance Fernandez and Ducut, Ezekiel and Hidalgo, Francisco Jose and {\\v S}tor, Sandi and Weerasinghe, Maheshya and Deja, Jordan Aiko},</br>\n  booktitle={Companion Proceedings of the 2026 Conference on Interactive Surfaces and Spaces},</br>\n  year={2026},</br>\n  pages={27--32},</br>\n  numpages={6},</br>\n  isbn={9798400730115},</br>\n  publisher={Association for Computing Machinery},</br>\n  address={New York, NY, USA},</br>\n  location={Turin, Italy},</br>\n  series={ISS Companion '26},</br>\n  doi={10.1145/3845796.3859302},</br>\n  url={https://doi.org/10.1145/3845796.3859302},</br>\n  keywords={mixed reality, head-mounted displays, jazz improvisation, piano learning, music education, creativity support, user study}</br>\n}"
+      
+      - id: metademo
+      title: "Demo: MetaMelodies as a Portable Piano Improvisation Learning Space"
+      authors: Jordan Aiko Deja, Francisco Jose Hidalgo, Rafael Michael Ramos Sarmiento, Jamar Lance Fernandez Miranda, Ezekiel Ducut, Mikkel Dominic Gamboa, Sandi Štor, Isidro Butaslac, Nicko R. Caluya & Maheshya Weerasinghe
+      year: 2026
+      venue: "ISS'26: 2026 Conference on Interactive Surfaces and Spaces"
+      link:
+      doi: "doi.org/10.1145/3845796.3859291"
+      file:
+      page: 
+      cite: /papers/metademo#cite
+      bibtex: /papers/metademo#bibtex
+      figure: ../assets/png/metademo.png
+      alt: "HXIL placeholder image for Demo: MetaMelodies as a Portable Piano Improvisation Learning Space"
+      abstract: ""
+      citation: "Jordan Aiko Deja, Francisco Jose Hidalgo, Rafael Michael Ramos Sarmiento, Jamar Lance Fernandez Miranda, Ezekiel Ducut, Mikkel Dominic Gamboa, Sandi Štor, Isidro Butaslac, Nicko R. Caluya & Maheshya Weerasinghe (2026). Demo: MetaMelodies as a Portable Piano Improvisation Learning Space. Companion Proceedings of the 2026 Conference on Interactive Surfaces and Spaces (ISS Companion '26), 99–103. https://doi.org/10.1145/3845796.3859291"
+      bibtex-cite: "@inproceedings{metademo,</br>\n  title={Demo: MetaMelodies as a Portable Piano Improvisation Learning Space},</br>\n  author={Deja, Jordan Aiko and Hidalgo, Francisco Jose and Sarmiento, Rafael Michael Ramos and Miranda, Jamar Lance Fernandez and Ducut, Ezekiel and Gamboa, Mikkel Dominic and {\\v S}tor, Sandi and Butaslac, Isidro and Caluya, Nicko R. and Weerasinghe, Maheshya},</br>\n  booktitle={Companion Proceedings of the 2026 Conference on Interactive Surfaces and Spaces},</br>\n  year={2026},</br>\n  pages={99--103},</br>\n  numpages={5},</br>\n  isbn={9798400730115},</br>\n  publisher={Association for Computing Machinery},</br>\n  address={New York, NY, USA},</br>\n  location={Turin, Italy},</br>\n  series={ISS Companion '26},</br>\n  doi={10.1145/3845796.3859291},</br>\n  url={https://doi.org/10.1145/3845796.3859291},</br>\n  keywords={mixed reality, extended reality, head-mounted displays, jazz improvisation, piano learning, piano roll, music education, creativity support}</br>\n}"  
+
+  papers:
     - id: delegatingordoing
       title: "Delegating or Doing? Understanding User Behavior in Hybrid Human–Agent Interfaces"
       authors: Gavin Dizon, Tyrone Justin Sta. Maria, Jordan Aiko Deja & Yasuyuki Sumi
