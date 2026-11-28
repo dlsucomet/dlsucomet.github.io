@@ -144,6 +144,50 @@ var papers = [
     "citation": "Gavin Dizon, Tyrone Justin Sta. Maria, Jordan Aiko Deja & Yasuyuki Sumi (2026). Delegating or Doing? Understanding User Behavior in Hybrid Human–Agent Interfaces. Proceedings of the 14th International Conference on Human-Agent Interaction (HAI '26), Article 19, 1–9. https://doi.org/10.1145/3841580.3841625"
     },
     {
+    "title": "Space-HUD: The Effect of XR Instruction Placement on Gloved Space Maintenance Tasks",
+    "year": "2026",
+    "authors": [
+        {
+            "type": "me",
+            "name": "Deja, Jordan Aiko"
+        },
+        {
+            "type": "coauth",
+            "name": "Gamboa, Mikkel Dominic"
+        },
+        {
+            "type": "coauth",
+            "name": "Ngo, Rendell Christian"
+        },
+        {
+            "type": "coauth",
+            "name": "Attygalle, Nuwan T"
+        },
+        {
+            "type": "coauth",
+            "name": "Vatavu, Radu-Daniel"
+        },
+        {
+            "type": "coauth",
+            "name": "Vanderdonckt, Jean"
+        }
+    ],
+    "doi": "",
+    "conference": "SpaceCHI 2026",
+    "proceedings": "Proceedings of the 5th International Conference on Human-Computer Interaction in Space Exploration",
+    "volume": "",
+    "keywords": "extended reality, spatial interfaces, instruction placement, space maintenance, gloved interaction",
+    "pages": "1-17",
+    "publisher": "",
+    "abstract": "",
+    "figures": ["spacehud"],
+    "pdf": "",
+    "award": [],
+    "isAbstract": "",
+    "url": "",
+    "citation": "Jordan Aiko Deja, Mikkel Dominic Gamboa, Rendell Christian Ngo, Nuwan T. Attygalle, Radu-Daniel Vatavu & Jean Vanderdonckt (2026). Space-HUD: The Effect of XR Instruction Placement on Gloved Space Maintenance Tasks. Proceedings of the 5th International Conference on Human-Computer Interaction in Space Exploration (SpaceCHI 2026), 1–17."
+},
+    {
         "title": "Comparative analysis of VGG-16, ResNet50, and EfficientNet-B1 with optimization techniques for crop disease detection",
         "year": "2026",
         "authors": [
