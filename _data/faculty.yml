@@ -3,27 +3,27 @@
   nickname: Briane
   program: Computer Science
   role: Associate Professor
-  interests: Complex Systems, Human-Computer Interaction, Social Computing
+  interests: HCI, Augmented Humans, Usable Security and Privacy, Human-Centered Mobility
   type: Faculty
   pic: ../assets/png/profile/briane_samson.jpg
   website: https://brianesamson.com
-- last: Fernandez
-  first: Austin
-  nickname: Austin
-  program: Computer Science
-  role: Assistant Professor
-  interests: Computing Education, Machine Learning, Human-Computer Interaction
-  type: Faculty
-  pic: ../assets/png/profile/austin_fernandez.jpg
 - last: Deja
   first: Jordan Aiko
   nickname: Jordan
   program: Computer Science
   role: Assistant Professor
-  interests: Human-Computer Interaction
+  interests: HCI, HDI, eXtended Reality
   type: Faculty
   pic: ../assets/png/profile/jordan_deja.jpg
-  website: https://jrdndj.notion.site
+  website: https://jrdndj.com
+- last: Fernandez
+  first: Austin
+  nickname: Austin
+  program: Computer Science
+  role: Assistant Professor
+  interests: HCI, Flow
+  type: Faculty
+  pic: ../assets/png/profile/austin_fernandez.jpg
 #- last: Chua
 #  first: Unisse
 #  nickname: Unisse
