@@ -85,6 +85,24 @@
       citation: "Daphne Janelyn Go, Harvey Shawn Chua, Robert Joachim Encinas, Kyle Carlo Lasala, Lanz Kendall Lim, Maria Monica Manlises, Tyler Justin Tan & Jordan Aiko Deja (2026). First Contact Matters: Exploring Pedestrian Perceptions of a Drone-Based Crossing Companion. 2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN), 1510–1515."
       bibtex-cite: "@inproceedings{go2026first,</br>\n  title={First Contact Matters: Exploring Pedestrian Perceptions of a Drone-Based Crossing Companion},</br>\n  author={Go, Daphne Janelyn and Chua, Harvey Shawn and Encinas, Robert Joachim and Lasala, Kyle Carlo and Lim, Lanz Kendall and Manlises, Maria Monica and Tan, Tyler Justin and Deja, Jordan Aiko},</br>\n  booktitle={2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)},</br>\n  pages={1510--1515},</br>\n  year={2026},</br>\n  organization={IEEE}</br>\n}"
 
+    - id: keytokey
+      title: "Key to Key: Empirical Analysis of Finger and Hand Transitions in Non-Conventional Keyboard Layouts"
+      authors: Gavin Dizon, Vince Anthony Esquivel, Mark Wilbur Lim, Justin Riley Uy, Jordan Aiko Deja, Ryan Austin Fernandez, Briane Paul Samson & Yasuyuki Sumi
+      year: 2026
+      venue: "12th International Conference on Computing and Artificial Intelligence (ICCAI ’26)"
+      link: https://doi.org/10.1145/3821244.3821370
+      doi: 10.1145/3821244.3821370
+      file:
+      page: /papers/keytokey
+      cite: /papers/keytokey#cite
+      bibtex: /papers/keytokey#bibtex
+      figure: ../assets/png/keytokey.png
+      alt: "HXIL placeholder image for Key to Key: Empirical Analysis of Finger and Hand Transitions in Non-Conventional Keyboard Layouts"
+      abstract: ""
+      citation: "Gavin Raine Dizon, Vince Anthony Esquivel, Mark Willbur Lim, Justin Riley Uy, Ryan Austin Fernandez, Jordan Aiko Deja, Briane Paul Samson & Yasuyuki Sumi (2026). Key to Key: Empirical Analysis of Finger and Hand Transitions in Non-Conventional Keyboard Layouts. Proceedings of the 2026 12th International Conference on Computing and Artificial Intelligence (ICCAI 2026), 807–815. https://doi.org/10.1145/3821244.3821370"
+      bibtex-cite: "@inproceedings{dizon2026keytokey,</br>\n  title={Key to Key: Empirical Analysis of Finger and Hand Transitions in Non-Conventional Keyboard Layouts},</br>\n  author={Dizon, Gavin Raine and Esquivel, Vince Anthony and Lim, Mark Willbur and Uy, Justin Riley and Fernandez, Ryan Austin and Deja, Jordan Aiko and Samson, Briane Paul and Sumi, Yasuyuki},</br>\n  booktitle={Proceedings of the 2026 12th International Conference on Computing and Artificial Intelligence},</br>\n  pages={807--815},</br>\n  year={2026},</br>\n  publisher={Association for Computing Machinery},</br>\n  doi={10.1145/3821244.3821370},</br>\n  url={https://doi.org/10.1145/3821244.3821370}</br>\n}"
+  
+
     - id: beyond-faders
       title: "Beyond Faders: Understanding 6DoF Gesture Ecologies in Music Mixing"
       authors: Jeremy Wertheim Co Chen, Rendell Christian Ngo, Cedric Matthew Yu, Hans Emilio Lumagui, Ethan Badayos & Jordan Aiko Deja
