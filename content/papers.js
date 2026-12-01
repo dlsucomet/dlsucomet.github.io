@@ -224,6 +224,58 @@ var papers = [
         "citation": "Danish Syazani Mohd Zakir, Zatul Alwani Shaffiei, Masitah Ghazali & Briane Paul V Samson (2026). Comparative analysis of VGG-16, ResNet50, and EfficientNet-B1 with optimization techniques for crop disease detection. Journal of Advanced Research Design, 143(1), 55–64."
     },
     {
+    "title": "Key to Key: Empirical Analysis of Finger and Hand Transitions in Non-Conventional Keyboard Layouts",
+    "year": "2026",
+    "authors": [
+        {
+            "type": "coauth",
+            "name": "Dizon, Gavin Raine"
+        },
+        {
+            "type": "coauth",
+            "name": "Esquivel, Vince Anthony"
+        },
+        {
+            "type": "coauth",
+            "name": "Lim, Mark Willbur"
+        },
+        {
+            "type": "coauth",
+            "name": "Uy, Justin Riley"
+        },
+        {
+            "type": "coauth",
+            "name": "Fernandez, Ryan Austin"
+        },
+        {
+            "type": "me",
+            "name": "Deja, Jordan Aiko"
+        },
+        {
+            "type": "coauth",
+            "name": "Samson, Briane Paul"
+        },
+        {
+            "type": "coauth",
+            "name": "Sumi, Yasuyuki"
+        }
+    ],
+    "doi": "10.1145/3821244.3821370",
+    "conference": "ICCAI 2026",
+    "proceedings": "Proceedings of the 2026 12th International Conference on Computing and Artificial Intelligence",
+    "volume": "",
+    "keywords": "",
+    "pages": "807-815",
+    "publisher": "Association for Computing Machinery",
+    "abstract": "",
+    "figures": ["keytokey"],
+    "pdf": "",
+    "award": [],
+    "isAbstract": "",
+    "url": "https://doi.org/10.1145/3821244.3821370",
+    "citation": "Gavin Raine Dizon, Vince Anthony Esquivel, Mark Willbur Lim, Justin Riley Uy, Ryan Austin Fernandez, Jordan Aiko Deja, Briane Paul Samson & Yasuyuki Sumi (2026). Key to Key: Empirical Analysis of Finger and Hand Transitions in Non-Conventional Keyboard Layouts. Proceedings of the 2026 12th International Conference on Computing and Artificial Intelligence (ICCAI 2026), 807–815. https://doi.org/10.1145/3821244.3821370"
+},
+    {
         "title": "OSM Science 2025: Diversifying the Study of OpenStreetMap",
         "year": "2026",
         "authors": [
